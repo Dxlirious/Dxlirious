@@ -50,7 +50,7 @@ I build containerized REST APIs and event-driven microservices with **Python (Fa
 | **[task-manager-api](https://github.com/Dxlirious/task-manager-api)** | Node.js, Express 5, PostgreSQL, Nginx, Docker, GitHub Actions | Full-stack task manager with session auth, RBAC, file uploads, SMTP notifications, automated API tests, and a CI pipeline (ESLint, tests, Docker build) |
 | **[pong-websocket-server](https://github.com/Dxlirious/pong-websocket-server)** | Node.js, WebSockets, PostgreSQL, Docker | Real-time multiplayer Pong server with a 60 FPS server-authoritative game loop, WebSocket state sync, PostgreSQL persistence, and Docker Compose setup |
 | **[dotnet-test-runner-threadpool](https://github.com/Dxlirious/dotnet-test-runner-threadpool)** | C#, .NET 9, Reflection, Multithreading | Custom attribute-driven testing framework and parallel CLI runner paired with an adaptive thread pool and load simulator |
-| **[MMO](https://github.com/Dxlirious/MMO)** | Python, Jupyter, scikit-learn, pandas, NumPy, Matplotlib | 6 Machine Learning notebooks and scripts covering EDA, Gradient Descent, Classification, Decision Trees, and Random Forest regression |
+| **[MML](https://github.com/Dxlirious/MML)** | Python, Jupyter, scikit-learn, pandas, NumPy, Matplotlib | 6 Machine Learning notebooks and scripts covering EDA, Gradient Descent, Classification, Decision Trees, and Random Forest regression |
 
 ---
 
