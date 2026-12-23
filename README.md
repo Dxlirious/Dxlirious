@@ -1,7 +1,7 @@
 <h1 align="center">Roman Pisarik</h1>
 
 <h3 align="center">
-Python Backend Developer | Software Engineering Student (BSUIR)
+Python Backend Developer | Distributed Systems & REST APIs
 </h3>
 
 <p align="center">
@@ -23,13 +23,13 @@ Python Backend Developer | Software Engineering Student (BSUIR)
 
 ## About Me
 
-Software Engineering student at **BSUIR** (Faculty of Computer Systems and Networks) focused on **Backend Development** and **Distributed Systems**.
+**Python Backend Developer** focused on **Backend Engineering**, **Distributed Systems**, and **Automated Testing**.
 
 I build containerized REST APIs and event-driven microservices with **Python (FastAPI)** and **Node.js (Express)**, working with **PostgreSQL**, **Apache Cassandra**, **Redis**, and **Apache Kafka**. I focus on clean layered architecture, OOP/SOLID principles, automated API testing (`pytest`, `httpx`), CI pipelines, and reproducible Docker-based deployments.
 
 - **Location:** Minsk, Belarus (Open to Remote)
 - **Languages:** English (C1 Advanced, [EF SET 92/100](https://cert.efset.org/en/GqyE3j)), Russian (Native)
-- **Open to:** Python Backend internships and Junior Backend Engineer roles
+- **Open to:** Python Backend Developer roles (Remote / Relocation)
 
 ---
 
